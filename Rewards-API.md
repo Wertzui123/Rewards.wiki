@@ -1,4 +1,4 @@
-Rewards comes with a simple API:
+Rewards comes with a simple but powerful API:
 
 ## API Methods
 ### Main::getWaitTime(Player $player): int
@@ -109,4 +109,5 @@ class RewardClaimEvent extends PlayerEvent implements Cancellable
         return $this->streak;
     }
 
-}```
+}
+```
