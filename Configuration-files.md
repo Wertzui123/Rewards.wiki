@@ -1,5 +1,5 @@
 Rewards currently has 2 config files: config.yml & messages.yml.
-In the config.yml, you can setup Rewards and edit settings. The messages file contains all messages sent to players by Rewards. I added a lot of comments to the config.yml to help users. In didn't use comments in the messages file, because I think it's self-explanatory.
+In the config.yml, you can setup Rewards and edit settings. The messages file contains all messages sent to players by Rewards. I added a lot of comments to the config.yml to help users. I didn't use any comments in the messages file though, because I think it's self-explanatory.
 
 config.yml:
 ```yaml
